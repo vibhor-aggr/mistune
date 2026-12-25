@@ -11,6 +11,8 @@ Unreleased
 * Require Python 3.11 or later; remove Python 3.10 support.
 * Remove the ``typing-extensions`` runtime dependency and use ``typing.Self``
   from the standard library.
+* Decode numeric character references to noncharacters and control
+  characters, such as ``&#xFFFE;``, instead of dropping them.
 
 Version 3.4.0
 -------------

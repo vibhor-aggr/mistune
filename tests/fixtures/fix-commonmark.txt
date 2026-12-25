@@ -129,6 +129,24 @@ b
 ````````````````````````````````
 
 
+## Numeric character references
+
+Numeric character references to noncharacters such as U+FFFE are
+decoded to that code point rather than dropped.
+
+```````````````````````````````` example
+(&#xFFFE;&#xFFFF;) &#xFDD0; &#1114111;
+.
+<p>(￾￿) ﷐ 􏿿</p>
+````````````````````````````````
+
+```````````````````````````````` example
+[a](/&#xFFFE; "&#xFFFE;")
+.
+<p><a href="/%EF%BF%BE" title="￾">a</a></p>
+````````````````````````````````
+
+
 ## Max depth
 
 
